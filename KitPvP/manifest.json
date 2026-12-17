@@ -1,0 +1,55 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§cStormy KitPvP",
+    "description": "Made by ItzStormyDev (Rainfall Technologies). /kit /shop /sell /spawn, combat tag, admin menu. Realms + worlds, cheats off. femboystormy.me",
+    "uuid": "fe440753-e8f9-4424-a692-1bb0ded95005",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "f3a58250-0681-406d-9edd-d68e7677b405",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "d591faf3-1fa1-4edb-8a61-4f520ae5f3cb",
+      "version": [
+        0,
+        1,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "ItzStormyDev"
+    ]
+  }
+}
