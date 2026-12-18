@@ -1,0 +1,19 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§bStormy CPS Check",
+    "description": "Made by ItzStormyDev (Rainfall Technologies). Shows clicks per second, alerts staff about high CPS. Realms + worlds, cheats off. femboystormy.me",
+    "uuid": "010d255b-96a8-4b18-92a1-50e337f8ebcb",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    { "type": "data", "uuid": "04f1c3d3-4922-4f1c-962a-705ca21ceb77", "version": [0, 1, 0] },
+    { "type": "script", "language": "javascript", "uuid": "96d7fb05-204d-44ec-a24e-b070f9959880", "version": [0, 1, 0], "entry": "scripts/main.js" }
+  ],
+  "dependencies": [
+    { "module_name": "@minecraft/server", "version": "2.0.0" },
+    { "module_name": "@minecraft/server-ui", "version": "2.0.0" }
+  ],
+  "metadata": { "authors": ["ItzStormyDev"] }
+}
