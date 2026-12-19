@@ -1,0 +1,19 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§bStormy Staff TP",
+    "description": "Made by ItzStormyDev (Rainfall Technologies). Lets staff teleport to players and back. Realms + worlds, cheats off. femboystormy.me",
+    "uuid": "6bb01ce3-f508-4e61-b7d6-9e695d77db39",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    { "type": "data", "uuid": "8eb1d338-c039-412b-a903-2f33ae549d49", "version": [0, 1, 0] },
+    { "type": "script", "language": "javascript", "uuid": "7d80ad9c-47b0-421c-a3da-0ad97773918a", "version": [0, 1, 0], "entry": "scripts/main.js" }
+  ],
+  "dependencies": [
+    { "module_name": "@minecraft/server", "version": "2.0.0" },
+    { "module_name": "@minecraft/server-ui", "version": "2.0.0" }
+  ],
+  "metadata": { "authors": ["ItzStormyDev"] }
+}
